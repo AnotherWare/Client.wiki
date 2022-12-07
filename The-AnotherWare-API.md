@@ -18,7 +18,7 @@ Information that we end up doing or modifying to improve or optimize, don't forg
 
 *   [Base64](#base64)
 
-## BLAKE
+### BLAKE
 
 > string Hash.BLAKE2(string Input)
 
