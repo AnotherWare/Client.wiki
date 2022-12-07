@@ -1,0 +1,1 @@
+Information that we end up doing or modifying to improve or optimize, don't forget, these are functions that everyone can do, it's not the best.
