@@ -19,4 +19,35 @@ Information that we end up doing or modifying to improve or optimize, don't forg
 *   [Base64](https://app.archbee.io/public/ibdg7erZcpVd41XkYTkOX/JWFI-8CFrFropuDQEgPHz)
 
 
+## Base64
+### Encode
+
+> string Base64.Encode(string Input)
+
+Returns a Base64 encoded `string`
+
+### Decode
+
+> string Base64.Decode(string Input)
+
+Returns a Base64 decoded `string`
+
+### Example
+
+```lua
+local txt='Hello, World!';
+local encode=Base64.Encode(txt);
+local decode=Base64.Decode(encode);
+
+print('Text Original: '..txt);
+print('Base64 Encode: '..encode);
+print('Base64 Decode: '..decode);
+```
+Output:
+```none
+Text Original: Hello, World!
+Base64 Encode: SGVsbG8sIFdvcmxkIQ==
+Base64 Decode: Hello, World!
+```
+
 ***
